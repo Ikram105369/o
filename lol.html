@@ -1,0 +1,25 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+    <title>LOL</title>
+</head>
+<body>
+    <h1>LOL stands for laugh out loud </h1>
+
+    <p id="result"></p>
+
+    <script>
+
+        var student = {
+            name: "Ikram",
+            age: 11,
+            school: "smartkidz School",
+            nationality: "Tanzanian",
+        };
+
+        var converted = JSON.stringify(student);
+          var revert = JSON.parse(converted) 
+            document.getElementById("result").innerHTML = revert.name
+</script>       
+</body>
+</html>
